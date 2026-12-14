@@ -49,7 +49,7 @@ def test_config_defaults():
         ses_region="us-east-1",
         memory=1024,
         timeout=300,
-        runtime="python3.9",
+        runtime="python3.12",
         contact_tags=[],
     )
 
@@ -332,7 +332,7 @@ class OtherTests(unittest.TestCase):
                 "us-east-1",
                 config.get("region"),
                 1024,
-                "python3.9",
+                "python3.12",
                 300,
                 None,
                 None,

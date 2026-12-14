@@ -2533,14 +2533,14 @@ files = [
 
 [[package]]
 name = "oauthlib"
-version = "3.2.2"
+version = "4.0.1"
 description = "A generic, spec-compliant, thorough implementation of the OAuth request-signing logic"
 category = "main"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.9"
 files = [
-    {file = "oauthlib-3.2.2-py3-none-any.whl", hash = "sha256:8139f29aac13e25d502680e9e19963e83f16838d48a0d71c287fe40e7067fbca"},
-    {file = "oauthlib-3.2.2.tar.gz", hash = "sha256:9859c40929662bec5d64f34d01c99e093149682a3f38915dc0655d5a633dd918"},
+    {file = "oauthlib-4.0.1-py3-none-any.whl", hash = "sha256:498a298876e996301950a5b053d12c31628bb7b895db03666430c69ce182eb61"},
+    {file = "oauthlib-4.0.1.tar.gz", hash = "sha256:3d73febdb6faa00f277c81fb04be7b7586fb96fc3b7f0b9c772dada69a25ede7"},
 ]
 
 [package.extras]
@@ -3141,7 +3141,6 @@ files = [
 
 [package.dependencies]
 python-http-client = ">=3.2.1"
-~
 
 [[package]]
 name = "setuptools"
@@ -3349,5 +3348,5 @@ gcp = ["c7n-gcp", "google-cloud-secret-manager"]
 
 [metadata]
 lock-version = "2.0"
-python-versions = "^3.7"
-content-hash = "c4f52b08fec197e6d79ef55d985b2a67a226ad7cca9c11d7041dc12371dead40"
+python-versions = "^3.9"
+content-hash = "96124280fa9f0cabe5db74539b56f73822b4cd63d2f4604ea7213516a2ae34b5"
