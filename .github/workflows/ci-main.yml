@@ -55,11 +55,9 @@ jobs:
       fail-fast: false
       matrix:
         # os: [ubuntu-latest, macos-latest, windows-latest]
-        os: [ubuntu-22.04]
+        os: [ubuntu-latest]
         python-version: ["3.10"]
-        include:
-          - os: ubuntu-22.04
-            python-version: 3.9
+        # include:
           # - os: ubuntu-latest
           #   python-version: 3.8
           # - os: ubuntu-latest
@@ -157,6 +155,6 @@ jobs:
           verbose: true
 
       - name: License Check
-        if: contains(matrix.python-version, '3.9') && contains(matrix.os, 'ubuntu')
+        if: contains(matrix.python-version, '3.10') && contains(matrix.os, 'ubuntu')
         run: |
           poetry run python tools/dev/license-check.py
