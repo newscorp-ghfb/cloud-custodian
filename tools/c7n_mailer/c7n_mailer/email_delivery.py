@@ -278,7 +278,7 @@ class EmailDelivery:
         account_id = sqs_message.get('account_id', sqs_message.get('account', 'unknown'))
         account = sqs_message.get('account', 'unknown')
         region = sqs_message.get('region', 'unknown')
-        recipient = ",".join(email_to_addrs)
+        recipient = ",".join(email_to_addrs or [])
         partition_key = str(sqs_message.get('execution_start', 'default'))
         dedup_id = f"email|{policy}|{account_id}|{account}|{region}|{recipient}"
 

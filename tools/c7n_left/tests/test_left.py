@@ -416,6 +416,7 @@ def test_cli_output_json(tmp_path):
                 "acl": "private",
                 "bucket": "c7n-aws-s3-encryption-audit-test-c",
                 "c7n:MatchedFilters": ["server_side_encryption_configuration"],
+                "c7n_resource_type_id": "id",
                 "id": ANY,
             },
         }
