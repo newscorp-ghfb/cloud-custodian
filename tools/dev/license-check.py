@@ -38,6 +38,7 @@ whitelist_packages = set(
         'pylint',  # ci for codelint, GPL
         'semgrep',  # ci, LGPLv2
         'ldap3',  # mailer dependency, LGPL
+        'autocommand',  # mailer dependency via jaraco.text, LGPLv3
         'sphinx-markdown-tables',  # docgen - GPL
         'docutils',  # docgen - couple of different licenses but bulk is public domain
         # 'chardet',  # requests dep - LPGL
@@ -64,6 +65,9 @@ def main():
         if dname in seen:
             continue
         if d.metadata['License'] in accept:
+            continue
+        # PEP 639 metadata (e.g. recent pip and wheel) only sets License-Expression
+        if d.metadata['License-Expression'] in accept:
             continue
 
         classifiers = d.metadata.get_all('Classifier') or ()
